@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		8C178D972E9430870087C70E /* Appetizers.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Appetizers.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C178D972E9430870087C70E /* FlowerShop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlowerShop.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		8C178D992E9430870087C70E /* Appetizers */ = {
+		8C178D992E9430870087C70E /* FlowerShop */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Appetizers;
+			path = FlowerShop;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,15 +32,15 @@
 		8C178D8E2E9430870087C70E = {
 			isa = PBXGroup;
 			children = (
-				8C178D992E9430870087C70E /* Appetizers */,
 				8C178D982E9430870087C70E /* Products */,
+				8C178D992E9430870087C70E /* FlowerShop */,
 			);
 			sourceTree = "<group>";
 		};
 		8C178D982E9430870087C70E /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8C178D972E9430870087C70E /* Appetizers.app */,
+				8C178D972E9430870087C70E /* FlowerShop.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		8C178D962E9430870087C70E /* Appetizers */ = {
+		8C178D962E9430870087C70E /* FlowerShop */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8C178DA22E9430880087C70E /* Build configuration list for PBXNativeTarget "Appetizers" */;
+			buildConfigurationList = 8C178DA22E9430880087C70E /* Build configuration list for PBXNativeTarget "FlowerShop" */;
 			buildPhases = (
 				8C178D932E9430870087C70E /* Sources */,
 				8C178D942E9430870087C70E /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				8C178D992E9430870087C70E /* Appetizers */,
+				8C178D992E9430870087C70E /* FlowerShop */,
 			);
-			name = Appetizers;
+			name = FlowerShop;
 			packageProductDependencies = (
 			);
 			productName = Appetizers;
-			productReference = 8C178D972E9430870087C70E /* Appetizers.app */;
+			productReference = 8C178D972E9430870087C70E /* FlowerShop.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 8C178D922E9430870087C70E /* Build configuration list for PBXProject "Appetizers" */;
+			buildConfigurationList = 8C178D922E9430870087C70E /* Build configuration list for PBXProject "FlowerShop" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8C178D962E9430870087C70E /* Appetizers */,
+				8C178D962E9430870087C70E /* FlowerShop */,
 			);
 		};
 /* End PBXProject section */
@@ -313,7 +313,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		8C178D922E9430870087C70E /* Build configuration list for PBXProject "Appetizers" */ = {
+		8C178D922E9430870087C70E /* Build configuration list for PBXProject "FlowerShop" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8C178DA02E9430880087C70E /* Debug */,
@@ -322,7 +322,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8C178DA22E9430880087C70E /* Build configuration list for PBXNativeTarget "Appetizers" */ = {
+		8C178DA22E9430880087C70E /* Build configuration list for PBXNativeTarget "FlowerShop" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8C178DA32E9430880087C70E /* Debug */,
